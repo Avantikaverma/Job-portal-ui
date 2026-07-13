@@ -29,8 +29,8 @@ const httpClient = axios.create({
 const PUBLIC_ENDPOINTS = [
   "/auth/login",
   "/auth/register",
-  "/companies",
-  "/contacts",
+  "/companies/public",
+  "/contacts/public",
 ];
 
 /**
@@ -147,7 +147,7 @@ httpClient.interceptors.response.use(
         case 401:
           // Only redirect to login if this is NOT a login request
           // and we're NOT already on the login page
-          const isLoginRequest = error.config.url.includes("/auth/login");
+          { const isLoginRequest = error.config.url.includes("/auth/login");
           const isOnLoginPage = window.location.pathname === "/login";
 
           if (!isLoginRequest && !isOnLoginPage) {
@@ -161,7 +161,7 @@ httpClient.interceptors.response.use(
             localStorage.removeItem("authToken");
             localStorage.removeItem("jobPortalUser");
           }
-          break;
+          break; }
         case 403:
           console.error("Access forbidden");
           break;
