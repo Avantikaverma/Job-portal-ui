@@ -24,7 +24,7 @@ export const API_ENDPOINTS = {
   // Company endpoints
   COMPANIES: "/companies/public",
   COMPANY_BY_ID: (id) => `/companies/${id}`,
-
+  ADMIN_COMPANIES: "/companies/admin",
   // Job endpoints (placeholder for future use)
   JOBS: "/jobs",
   JOB_BY_ID: (id) => `/jobs/${id}`,
@@ -42,8 +42,8 @@ export const API_ENDPOINTS = {
   CONTACTS: "/contacts/public",
   CONTACT_BY_ID: (id) => `/contacts/${id}`,
   ADMIN_CONTACTS: "/admin/contacts",
-  ADMIN_CONTACTS_SORT: "/admin/contacts/sort",
-  ADMIN_CONTACTS_PAGE: "/admin/contacts/page",
+  ADMIN_CONTACTS_SORT: "/contacts/admin/sort",
+  ADMIN_CONTACTS_PAGE: "/contacts/page/admin",
   UPDATE_CONTACT_STATUS: (id) => `/admin/contacts/${id}/status`,
 
   // CSRF token endpoint
